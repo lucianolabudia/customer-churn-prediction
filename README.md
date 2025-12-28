@@ -89,3 +89,28 @@ Se seleccionó la **Regresión Logística** por su capacidad superior para ident
 ├── requirements.txt        # Librerías necesarias
 └── README.md               # Documentación del proyecto
 ```
+
+## 🚀 Dashboard Interactivo
+
+Para hacer este modelo accesible a usuarios no técnicos, se desarrolló una aplicación web con **Streamlit**.
+
+![Dashboard Preview](assets/dashboard_preview.png)
+
+**Características del Dashboard:**
+
+- **Interfaz Intuitiva:** Barra lateral para ingresar parámetros del cliente (demográficos, servicios, pagos).
+- **Procesamiento en Tiempo Real:** Transforma los inputs del usuario, aplica el escalado (`StandardScaler`) y consulta el modelo (`Logistic Regression`).
+- **Visualización de Riesgo:** Gráfico de velocímetro (Gauge Chart) con Plotly para visualizar la probabilidad de fuga.
+- **Sistema de Recomendación:** Si la probabilidad supera el 50%, el sistema sugiere acciones comerciales específicas (ej. ofrecer descuentos).
+
+### 📍 Cómo ejecutar el Dashboard localmente
+
+1.  Clona el repositorio.
+2.  Instala las dependencias:
+    ```bash
+    pip install -r requirements.txt
+    ```
+3.  Ejecuta la aplicación:
+    ```bash
+    streamlit run app.py
+    ```
